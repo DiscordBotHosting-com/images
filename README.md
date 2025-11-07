@@ -27,95 +27,95 @@ is tagged correctly.
 ## Available Images
 ### [Oses](/oses)
 * [alpine](/oses/alpine)
-  * `ghcr.io/parkervcp/yolks:alpine`
+  * `ghcr.io/DiscordBotHosting-com/yolks:alpine`
 * [debian](/oses/debian)
-  * `ghcr.io/parkervcp/yolks:debian`
+  * `ghcr.io/DiscordBotHosting-com/yolks:debian`
 * [ubuntu](/oses/ubuntu)
-  * `ghcr.io/parkervcp/yolks:ubuntu`
+  * `ghcr.io/DiscordBotHosting-com/yolks:ubuntu`
 ### [Bot](/bot)  
   * [`bastion`](/bot/bastion)
-    * `ghcr.io/parkervcp/yolks:bot_bastion`
+    * `ghcr.io/DiscordBotHosting-com/yolks:bot_bastion`
   * [`parkertron`](/bot/parkertron)
-    * `ghcr.io/parkervcp/yolks:bot_parkertron`
+    * `ghcr.io/DiscordBotHosting-com/yolks:bot_parkertron`
   * [`redbot`](/bot/red)
-    * `ghcr.io/parkervcp/yolks:bot_red`
+    * `ghcr.io/DiscordBotHosting-com/yolks:bot_red`
   * [`sinusbot`](/bot/sinusbot)
-    * `ghcr.io/parkervcp/yolks:bot_sinusbot`
+    * `ghcr.io/DiscordBotHosting-com/yolks:bot_sinusbot`
 ### [Cassandra](/cassandra)
   * [`cassandra_java8_python27`](/cassandra/cassandra_java8_python2)
-    * `ghcr.io/parkervcp/yolks:cassandra_java11_python2`
+    * `ghcr.io/DiscordBotHosting-com/yolks:cassandra_java11_python2`
   * [`cassandra_java11_python3`](/cassandra/cassandra_java11_python3)
-    * `ghcr.io/parkervcp/yolks:cassandra_java11_python3`
+    * `ghcr.io/DiscordBotHosting-com/yolks:cassandra_java11_python3`
 ### [dotNet](/dotnet)
   * [`dotnet2.1`](/dotnet/2.1)
-    * `ghcr.io/parkervcp/yolks:dotnet_2.1`
+    * `ghcr.io/DiscordBotHosting-com/yolks:dotnet_2.1`
   * [`dotnet3.1`](/dotnet/3.1)
-    * `ghcr.io/parkervcp/yolks:dotnet_3.1`
+    * `ghcr.io/DiscordBotHosting-com/yolks:dotnet_3.1`
   * [`dotnet5.0`](/dotnet/5.0)
-    * `ghcr.io/parkervcp/yolks:dotnet_5`        
+    * `ghcr.io/DiscordBotHosting-com/yolks:dotnet_5`        
 ### [Erlang](/erlang)
   * [`erlang22`](/erlang/22)
-    * `ghcr.io/parkervcp/yolks:erlang_22`
+    * `ghcr.io/DiscordBotHosting-com/yolks:erlang_22`
   * [`erlang23`](/erlang/23)
-    * `ghcr.io/parkervcp/yolks:erlang_23`
+    * `ghcr.io/DiscordBotHosting-com/yolks:erlang_23`
   * [`erlang24`](/erlang/24)
-    * `ghcr.io/parkervcp/yolks:erlang_24`
+    * `ghcr.io/DiscordBotHosting-com/yolks:erlang_24`
 ### [Games](/games)  
   * [`arma3`](/games/arma3)
-    * `ghcr.io/parkervcp/games:arma3`
+    * `ghcr.io/DiscordBotHosting-com/games:arma3`
   * [`fivem`](/games/fivem)
-	* `ghcr.io/parkervcp/games:fivem`
+	* `ghcr.io/DiscordBotHosting-com/games:fivem`
   * [`source`](/games/source)
-	* `ghcr.io/parkervcp/games:source`    
+	* `ghcr.io/DiscordBotHosting-com/games:source`    
 ### [Golang](/go)
   * [`go1.14`](/go/1.14)
-    * `ghcr.io/parkervcp/yolks:go_1.14`
+    * `ghcr.io/DiscordBotHosting-com/yolks:go_1.14`
   * [`go1.15`](/go/1.15)
-    * `ghcr.io/parkervcp/yolks:go_1.15`
+    * `ghcr.io/DiscordBotHosting-com/yolks:go_1.15`
   * [`go1.16`](/go/1.16)
-    * `ghcr.io/parkervcp/yolks:go_1.16`
+    * `ghcr.io/DiscordBotHosting-com/yolks:go_1.16`
 ### [Java](/java)
   * [`java7`](/java/7)
-    * `ghcr.io/parkervcp/yolks:java_7`
+    * `ghcr.io/DiscordBotHosting-com/yolks:java_7`
   * [`java8`](/java/8)
-    * `ghcr.io/parkervcp/yolks:java_8`
+    * `ghcr.io/DiscordBotHosting-com/yolks:java_8`
   * [`java9`](/java/9)
-    * `ghcr.io/parkervcp/yolks:java_9`
+    * `ghcr.io/DiscordBotHosting-com/yolks:java_9`
   * [`java11`](/java/11)
-    * `ghcr.io/parkervcp/yolks:java_11`
+    * `ghcr.io/DiscordBotHosting-com/yolks:java_11`
   * [`java14`](/java/14)
-    * `ghcr.io/parkervcp/yolks:java_14`
+    * `ghcr.io/DiscordBotHosting-com/yolks:java_14`
   * [`java16`](/java/16)
-    * `ghcr.io/parkervcp/yolks:java_16`
+    * `ghcr.io/DiscordBotHosting-com/yolks:java_16`
   * [`java16`](/java/17)
-    * `ghcr.io/parkervcp/yolks:java_17`    
+    * `ghcr.io/DiscordBotHosting-com/yolks:java_17`    
 ### [Nodejs](/nodejs)
   * [`node12`](/nodejs/12)
-    * `ghcr.io/parkervcp/yolks:nodejs_12`
+    * `ghcr.io/DiscordBotHosting-com/yolks:nodejs_12`
   * [`node14`](/nodejs/14)
-    * `ghcr.io/parkervcp/yolks:nodejs_14`
+    * `ghcr.io/DiscordBotHosting-com/yolks:nodejs_14`
   * [`node15`](/nodejs/15)
-    * `ghcr.io/parkervcp/yolks:nodejs_15`
+    * `ghcr.io/DiscordBotHosting-com/yolks:nodejs_15`
   * [`node16`](/nodejs/16)
-    * `ghcr.io/parkervcp/yolks:nodejs_16`
+    * `ghcr.io/DiscordBotHosting-com/yolks:nodejs_16`
   * [`node16`](/nodejs/17)
-    * `ghcr.io/parkervcp/yolks:nodejs_17`    
+    * `ghcr.io/DiscordBotHosting-com/yolks:nodejs_17`    
 ### [Python](/python)
   * [`python3.7`](/python/3.7)
-    * `ghcr.io/parkervcp/yolks:python_3.7`
+    * `ghcr.io/DiscordBotHosting-com/yolks:python_3.7`
   * [`python3.8`](/python/3.8)
-    * `ghcr.io/parkervcp/yolks:python_3.8`
+    * `ghcr.io/DiscordBotHosting-com/yolks:python_3.8`
   * [`python3.9`](/python/3.9)
-    * `ghcr.io/parkervcp/yolks:python_3.9`
+    * `ghcr.io/DiscordBotHosting-com/yolks:python_3.9`
   * [`python3.10`](/python/3.10)
-    * `ghcr.io/parkervcp/yolks:python_3.10`    
+    * `ghcr.io/DiscordBotHosting-com/yolks:python_3.10`    
 ### [Voice](/voice)
   * [`TeaSpeak`](/teaspeak)
-    * `ghcr.io/parkervcp/yolks:voice_teaspeak`    
+    * `ghcr.io/DiscordBotHosting-com/yolks:voice_teaspeak`    
 ### [Installation Images](/installers)
 
 * [`alpine-install`](/installers/alpine)
-  * `ghcr.io/parkervcp/installers:alpine`
+  * `ghcr.io/DiscordBotHosting-com/installers:alpine`
 
 * [`debian-install`](/installers/debian)
-  * `ghcr.io/parkervcp/installers:debian`
+  * `ghcr.io/DiscordBotHosting-com/installers:debian`

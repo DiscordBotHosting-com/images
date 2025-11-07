@@ -36,4 +36,4 @@ jobs:
           platforms: linux/amd64
           push: true
           tags: |
-            ghcr.io/jrh-1997/yolks:nexus_${{ matrix.tag }}
+            ghcr.io/DiscordBotHosting-com/yolks:nexus_${{ matrix.tag }}

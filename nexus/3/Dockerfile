@@ -15,7 +15,7 @@
 FROM registry.access.redhat.com/ubi8/ubi-minimal
 
 LABEL author="Sonatype" maintainer="support@sonatype.com"
-LABEL       org.opencontainers.image.source="https://github.com/jrh-1997/images"
+LABEL       org.opencontainers.image.source="https://github.com/DiscordBotHosting-com/images"
 LABEL       org.opencontainers.image.licenses=MIT
 
 

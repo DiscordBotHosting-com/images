@@ -38,4 +38,4 @@ jobs:
           #,linux/arm64
           push: true
           tags: |
-            ghcr.io/jrh-1997/yolks:puppeteer_nodejs_${{ matrix.tag }}
+            ghcr.io/DiscordBotHosting-com/yolks:puppeteer_nodejs_${{ matrix.tag }}

@@ -37,4 +37,4 @@ jobs:
           platforms: linux/amd64
           push: true
           tags: |
-            ghcr.io/jrh-1997/yolks:go_${{ matrix.tag }}
+            ghcr.io/DiscordBotHosting-com/yolks:go_${{ matrix.tag }}
