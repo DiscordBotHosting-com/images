@@ -1,4 +1,4 @@
-FROM        ghcr.io/DiscordBotHosting-com/yolks:debian
+FROM        ghcr.io/parkervcp/yolks:debian
 
 LABEL authors="Querijn"
 

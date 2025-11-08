@@ -1,4 +1,4 @@
-FROM        --platform=$BUILDPLATFORM ghcr.io/DiscordBotHosting-com/yolks:debian
+FROM        --platform=$BUILDPLATFORM ghcr.io/parkervcp/yolks:debian
 
 LABEL       author="Torsten Widmann" maintainer="info@goover.de"
 

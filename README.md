@@ -29,7 +29,7 @@ is tagged correctly.
 * [alpine](/oses/alpine)
   * `ghcr.io/DiscordBotHosting-com/yolks:alpine`
 * [debian](/oses/debian)
-  * `ghcr.io/DiscordBotHosting-com/yolks:debian`
+  * `ghcr.io/parkervcp/yolks:debian`
 * [ubuntu](/oses/ubuntu)
   * `ghcr.io/DiscordBotHosting-com/yolks:ubuntu`
 ### [Bot](/bot)  
